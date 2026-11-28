@@ -24,11 +24,9 @@ const heart='<svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 
 
 /* ---------- 2. POST CARD & POST PAGE ---------- */
 /* tile(): builds the picture part of a post (real photo if given, otherwise animated colours + emoji) */
-<<<<<<< HEAD
+
 const tile=(p,i=0,emoji=p.emoji)=>`<div class="art ${p.img?"ph bd":""}" style="--c1:${p.c1};--c2:${p.c2};${p.img?`background-image:url('${p.img}')`:''}"></div>${p.img?`<img class="pic" src="${p.img}" alt="" loading="lazy" onload="this.classList.add(this.naturalWidth/this.naturalHeight<1.15?'por':'lnd')">`:`<div class="emo" style="animation:fl ${5+i}s ease-in-out infinite">${emoji}</div>`}<div class="shine"></div>`;
-=======
-const tile=(p,i=0,emoji=p.emoji)=>`<div class="art ${p.img?"ph":""}" style="--c1:${p.c1};--c2:${p.c2};${p.img?`background-image:url('${p.img}')`:''}"></div>${p.img?"":`<div class="emo" style="animation:fl ${5+i}s ease-in-out infinite">${emoji}</div>`}<div class="shine"></div>`;
->>>>>>> ea3f0503f13b82fca0d94b66a21c84f258781a39
+
 /* card(): one post card on the grid = picture + title + short text + LIKE button. Clicking the picture opens #post-<id> */
 const card=p=>`<article class="card rv"><a class="tile" href="#post-${p.id}" data-t><span class="badge">${p.type}</span>${tile(p)}</a>
  <div class="info"><div><h3>${p.title}</h3><p>${p.short}</p></div><button class="like ${likes[p.id]?"liked":""}" data-id="${p.id}" aria-label="Like">${heart}<span>${cnt(p.id)}</span></button></div></article>`;
@@ -48,8 +46,7 @@ function post(p){
 <<<<<<< HEAD
   <div class="cover${p.img?" pc":""}" id="cov">
 =======
-  <div class="cover" id="cov">${tile(p)}</div>
->>>>>>> ea3f0503f13b82fca0d94b66a21c84f258781a39
+
   <h2 class="big" style="margin-bottom:0">${p.title}</h2>
   <div class="meta"><span>📅 ${p.date}</span><span>📍 ${p.place}</span><span>🏷️ ${p.type}</span><button class="like ${likes[p.id]?"liked":""}" data-id="${p.id}">${heart}<span>${cnt(p.id)}</span></button><button class="sh" id="shr">🔗 Share</button></div>
   <div class="text">${p.body.map(t=>`<p>${t}</p>`).join("")}</div>
@@ -69,11 +66,9 @@ const gp=(p,k)=>({...p,img:p.photos[k],c1:k%2?p.c2:p.c1,c2:k%2?p.c1:p.c2});
 
 /* ---------- 3. LIGHTBOX (big photo viewer, opens when a gallery photo is clicked) ---------- */
 let li=0;
-<<<<<<< HEAD
+
 function lb(k){const p=cur;li=(k+p.photos.length)%p.photos.length;const g=p.photos[li];$("#lbi").innerHTML=g?`<div class="tile lbn"><img class="pic" src="${g}" alt=""></div>`:`<div class="tile">${tile(gp(p,li),li,gE(li))}</div>`;}
-=======
-function lb(k){const p=cur;li=(k+p.photos.length)%p.photos.length;$("#lbi").innerHTML=`<div class="tile">${tile(gp(p,li),li,gE(li))}</div>`;$("#lb").classList.add("on")}
->>>>>>> ea3f0503f13b82fca0d94b66a21c84f258781a39
+
 
 /* ---------- 4. CLICK HANDLING ----------
    One listener handles: LIKE buttons (heart burst), gallery photos, lightbox arrows/close,
