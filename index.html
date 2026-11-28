@@ -543,8 +543,9 @@ With supportive faculty, an engaging academic environment and a strong focus on 
 
 
   
+<!--4 Boxes in the about section -->
 
-    <div class="stats rv"><div class="stat"><b data-n="2025">0</b>Founded</div><div class="stat"><b data-n="6">0</b>Programmes</div><div class="stat"><b data-n="100">0</b>People reached</div><div class="stat"><b data-n="12">0</b>Volunteers</div></div>
+    <div class="stats rv" style="margin-top:42px"><div class="stat"><b data-n="2025">0</b>Founded</div><div class="stat"><b data-n="6">0</b>Programmes</div><div class="stat"><b data-n="100">0</b>People reached</div><div class="stat"><b data-n="12">0</b>Volunteers</div></div>
     <div class="sec"><p class="eyebrow">Our journey</p><h2 class="big">How we got here.</h2><div class="tl" id="tl"><div class="fill" id="tf"></div></div></div>
   </div>
 
@@ -823,7 +824,7 @@ tickCD();setInterval(tickCD,1000);
 /* Welcome section (photo + text + badge) built from ABOUT_HOME */
 const A=ABOUT_HOME;
 $("#wel").innerHTML=`<div class="wimg"><div class="clip">${tile({img:"images/outreach2.jpg",c1:A.c1,c2:A.c2,emoji:A.emoji})}</div>
-  <div class="wb"><i>📅</i><div><b>${A.badgeNum}</b><small>${A.badgeText}</small></div></div></div>
+  <div class="wb"><i>.</i><div><b>${A.badgeNum}</b><small>${A.badgeText}</small></div></div></div>
   <div class="wt"><p class="k">${A.kicker}</p><h2>${A.title}</h2>${A.text.map(t=>`<p>${t}</p>`).join("")}
   <ul>${A.points.map(p=>`<li>${p}</li>`).join("")}</ul><a class="btn mag" href="#about">Learn more about us ↗</a></div>`;
 
