@@ -823,7 +823,7 @@ tickCD();setInterval(tickCD,1000);
 
 /* Welcome section (photo + text + badge) built from ABOUT_HOME */
 const A=ABOUT_HOME;
-$("#wel").innerHTML=`<div class="wimg"><div class="clip">${tile({img:"images/outreach2.jpg",c1:A.c1,c2:A.c2,emoji:A.emoji})}</div>
+$("#wel").innerHTML=`<div class="wimg"><div class="clip">${tile({img:"images/cutout.png",c1:A.c1,c2:A.c2,emoji:A.emoji})}</div>
   <div class="wb"><i>.</i><div><b>${A.badgeNum}</b><small>${A.badgeText}</small></div></div></div>
   <div class="wt"><p class="k">${A.kicker}</p><h2>${A.title}</h2>${A.text.map(t=>`<p>${t}</p>`).join("")}
   <ul>${A.points.map(p=>`<li>${p}</li>`).join("")}</ul><a class="btn mag" href="#about">Learn more about us ↗</a></div>`;
