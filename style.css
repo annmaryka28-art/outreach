@@ -353,7 +353,7 @@ footer h4{color:var(--a);margin-bottom:10px}footer a{display:block;padding:2px 0
    Turns animations off for visitors who asked their device for less motion.
    ============================================================ */
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}.rv{opacity:1;transform:none}#pre{display:none}}
-<<<<<<< HEAD
+
 .art.bd{filter:blur(22px) saturate(1.1)}
 .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .pic.por{object-fit:contain}
@@ -365,5 +365,4 @@ footer h4{color:var(--a);margin-bottom:10px}footer a{display:block;padding:2px 0
 .gallery .tile.nat .pic{position:static;display:block;width:100%;height:auto;object-fit:initial}
 .lb .tile.lbn{width:auto;aspect-ratio:auto;background:none;box-shadow:none;overflow:visible}
 .lb .tile.lbn .pic{position:static;display:block;width:auto;height:auto;max-width:88vw;max-height:84vh;object-fit:contain;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-=======
->>>>>>> ea3f0503f13b82fca0d94b66a21c84f258781a39
+
