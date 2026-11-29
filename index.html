@@ -465,7 +465,7 @@ footer h4{color:var(--a);margin-bottom:10px}footer a{display:block;padding:2px 0
       <div class="rail" id="rail"></div></div>
 
     <!-- Statistics (edit numbers in data-n="...") -->
-    <div class="sec stats rv"><div class="stat"><b data-n="6">0</b>Programmes</div><div class="stat"><b data-n="100">0</b>People reached</div><div class="stat"><b data-n="6">0</b>programmes </div><div class="stat"><b data-n="20">0</b>Student volunteers</div></div>
+    <div class="sec stats rv"><div class="stat"><b data-n="6">0</b>Programmes</div><div class="stat"><b data-n="100">0</b>People reached</div><div class="stat"><b data-n="20">0</b>Student volunteers</div></div>
 
     <!-- Testimonials -->
     <div class="sec rv"><p class="eyebrow">Voices</p><h2 class="big">What people say.</h2>
@@ -546,7 +546,8 @@ With supportive faculty, an engaging academic environment and a strong focus on 
 <!--4 Boxes in the about section -->
 
     <div class="stats rv" style="margin-top:42px"><div class="stat"><b data-n="2025">0</b>Founded</div><div class="stat"><b data-n="6">0</b>Programmes</div><div class="stat"><b data-n="100">0</b>People reached</div><div class="stat"><b data-n="12">0</b>Volunteers</div></div>
-    <div class="sec"><p class="eyebrow">Our journey</p><h2 class="big">How we got here.</h2><div class="tl" id="tl"><div class="fill" id="tf"></div></div></div>
+<!-- Our journey section --><!--currently hidden-->
+    <div class="sec" hidden><p class="eyebrow">Our journey</p><h2 class="big">How we got here.</h2><div class="tl" id="tl"><div class="fill" id="tf"></div></div></div>
   </div>
 
   <!-- TEAM page: cards are made from the TEAM list in data.js -->
@@ -613,7 +614,9 @@ const POSTS=[
 /* TEAM: [name, role, photo] - shown on the Team page. The photo is optional: ["Dr. Jane Doe","Coordinator","photos/jane.jpg"] (leave it out to show initials). */
 const TEAM=[["DR.JOHN T ABRAHAM","HOD"],["BINSHA BINNY","FACULTY CO-ORDINATOR"],["ANUPAMA GIREESH","VOLENTEER"],["DIYA DINESH","VOLENTEER"],["AYSHWARYA JOSEPH","VOLENTEER"],["RITTU MARIYA SONEY","VOLENTEER"],["MASOUMA S AYATH","VOLENTEER"],["ANUSREE A S","VOLENTEER"],["AISWARY ASOKAN","VOLENTEER"],["SARA SELMON","VOLENTEER"],["GAYATHRI SURYA A","VOLENTEER"],["DEVAPRIYA V S","VOLENTEER"],["ISRA AMEENA K M","VOLENTEER"],["ANNMARY K A","VOLENTEER"]];
 /* TIMELINE: [year, heading, description, picture] - shown on the About page. The picture is optional, e.g. "photos/2014.jpg". */
-const TIMELINE=[["2023","Department founded"],["2025","First outreach"],["2026","Extension Activity launched"],["2026","100 people reached","A milestone for the whole team."],["2026","Growing every year"]];
+
+const TIMELINE=[["2020","Department founded"],["2025","First outreach"],["2026","Extension Activity launched"],["2026","100 people reached","A milestone for the whole team."],["2026","Growing every year"]];
+
 /* QUOTES: [what they said, who said it, small round photo (optional)] - the rotating box on the Home page. */
 const QUOTES=[["The children still talk about the robot they built that day.","HOD of Dep"],["I learned to use UPI safely. My family is so happy.","Binsha miss"],["Teaching others made me a better programmer.","Student volunteer"]];
 /* IMAGES: extra pictures for other parts of the site ("" = not used).
